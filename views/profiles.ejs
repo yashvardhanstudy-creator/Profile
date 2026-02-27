@@ -1,0 +1,9 @@
+<div class="container">
+  <% if (typeof profiles !== 'undefined' && profiles && profiles.length > 0) { %>
+  <% for (let i=0; i < profiles.length; i++) { %>
+  <%- include('card', { profile: profiles[i] }) %>
+  <% } %>
+  <% } else { %>
+  <p>No profiles available.</p>
+  <% } %>
+</div>

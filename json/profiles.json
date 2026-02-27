@@ -1,0 +1,46 @@
+{
+    "profiles": [
+        {
+            "name": "Default",
+            "img": "/images/profile/vc.png",
+            "email": "default@example.com",
+            "phone": "+1234567890",
+            "designation": "Vice Chancellor",
+            "discription": "This is the default profile for the Vice Chancellor of IGU.",
+            "categories": {
+                "theme": "lorem ipsum vsdsadvsdv ds vge fs es fsdv gfvs efs vgs efs vbs sfd vgvsd fgwsv dg sdfgs edgf g lorem ipsum vsdsadvsdv ds vge fs es fsdv gfvs efs vgs efs vbs sfd vgvsd fgwsv dg sdfgs edgf glorem ipsum vsdsadvsdv ds vge fs es fsdv gfvs efs vgs efs vbs sfd vgvsd fgwsv dg sdfgs edgf glorem ipsum vsdsadvsdv ds vge fs es fsdv gfvs efs vgs efs vbs sfd vgvsd fgwsv dg sdfgs edgf g",
+                "notifications": true,
+                "language": "lorem ipsum vsdsadvsdv ds vge fs es fsdv gfvs efs vgs efs vbs sfd vgvsd fgwsv dg sdfgs edgf g lorem ipsum vsdsadvsdv ds vge fs es fsdv gfvs efs vgs efs vbs sfd vgvsd fgwsv dg sdfgs edgf glorem ipsum vsdsadvsdv ds vge fs es fsdv gfvs efs vgs efs vbs sfd vgvsd fgwsv dg sdfgs edgf glorem ipsum vsdsadvsdv ds vge fs es fsdv gfvs efs vgs efs vbs sfd vgvsd fgwsv dg sdfgs edgf g"
+            }
+        },
+        {
+            "name": "Dark Mode",
+            "email": "dark@example.com",
+            "categories": {
+                "theme": "dark",
+                "notifications": false,
+                "language": "en"
+            }
+        },
+        {
+            "name": "Spanish User",
+            "email": "spanish@example.com", 
+            "img": "/images/profile/vc.png",
+            "categories": {
+                "theme": "light",
+                "notifications": true,
+                "language": "es"
+            }
+        },
+        {
+            "name": "No Notifications",
+            "email": "nonotifications@example.com",
+            "img": "/images/profile/vc.png",
+            "categories": {
+                "theme": "light",
+                "notifications": false,
+                "language": "en"
+            }
+        }
+    ]
+}

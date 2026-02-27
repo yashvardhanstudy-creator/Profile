@@ -1,0 +1,23 @@
+<div class="card mb-4">
+  <div class="card-body d-flex">
+    <img src="<%= profile.img %>" alt="<%= profile.name %>">
+    <div class="ms-3">
+      <h2>
+        <%= profile.name %>
+      </h2>
+      <p class="card-text">
+        <%= profile.email %>
+      </p>
+      <p class="card-text">
+        <%= profile.phone %>
+      </p>
+      <p class="card-text">
+        <%= profile.designation %>
+      </p>
+      <p class="card-text">
+        <%= profile.description %>
+      </p>
+    </div>
+  </div>
+  <a href="/profile/<%= profile.name %>" class="button">Read More</a>
+</div>
